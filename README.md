@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Cuvinte cheie: [cupon Nemira](https://cuponoman.ro/magazin/nemira), [cod promotional Nemira](https://cuponoman.ro/magazin/nemira), [cod reducere Nemira](https://cuponoman.ro/magazin/nemira), [voucher Nemira](https://cuponoman.ro/magazin/nemira) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod reducere, voucher, cupon, [cod promotional Nemira](https://cuponoman.ro/magazin/nemira) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
