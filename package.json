@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-nemira",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Nemira",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "nemira",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-nemira.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/nemira"
+}
